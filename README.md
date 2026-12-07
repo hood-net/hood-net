@@ -26,6 +26,7 @@ $\color{#362C54}{\texttt{Jason}}$ $\color{#834E74}{\texttt{Todd}}$ $\color{#C4C3
       <a href="https://github.com/pt-everypony">@𝘱𝘵-𝘦𝘷𝘦𝘳𝘺𝘱𝘰𝘯𝘺
       <br>
       <a href="https://github.com/animal-town">@𝘢𝘯𝘪𝘮𝘢𝘭-𝘵𝘰𝘸𝘯
+      <br>
       <a href="https://github.com/pt-fandom">@𝘱𝘵-𝘧𝘢𝘯𝘥𝘰𝘮
   </td>
     <td width="50%" style="padding: 20px; text-align: center;">
